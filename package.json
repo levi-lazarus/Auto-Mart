@@ -10,8 +10,8 @@
     "build:data": "node scripts/build-data.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Levi Lazarus",
+  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",

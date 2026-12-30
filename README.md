@@ -2,6 +2,8 @@
 
 A car marketplace with a clean grey and white UI, a **real-time 3D showroom** built with three.js, and an **Express REST API** with JWT authentication.
 
+**Live demo:** https://auto-mart-public.vercel.app/
+
 ![AutoMart hero](public/images/cars/porsche-911.jpg)
 
 ## Highlights
@@ -92,3 +94,16 @@ Data is kept in memory and resets on restart. Swapping in a database only touche
 - **three.js:** MIT licence.
 
 Brand names are used for illustration only. AutoMart is not a real dealership.
+
+## Contributing
+
+Issues and pull requests are welcome.
+
+1. Fork the repo and create a branch: `git checkout -b fix/short-description`
+2. Install and run it: `npm install`, then `npm run dev`.
+3. Run the API tests with `npm test` and add tests for any new endpoint.
+4. Open a pull request that explains what changed and why, with a screenshot for UI changes.
+
+## License
+
+The code is released under the [MIT License](LICENSE). Photos and the 3D model keep their own licences, listed in Credits above.
